@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-07T21:28:40+00:00",
+  "last_run_utc": "2026-12-08T17:36:28+00:00",
   "last_run_status": "success",
   "data_start": "2016-01-01",
-  "data_end": "2026-12-06",
+  "data_end": "2026-12-07",
   "files": {
     "load": "data/load.parquet",
     "generation": "data/generation.parquet",
