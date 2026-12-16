@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-16T16:39:43+00:00",
+  "last_run_utc": "2026-12-16T18:47:47+00:00",
   "last_run_status": "success",
   "data_start": "2016-01-01",
   "data_end": "2026-12-15",
@@ -9,8 +9,8 @@
     "flows": "data/flows.parquet"
   },
   "revisions_last_run": {
-    "load": 105,
-    "generation": 439,
-    "flows": 199
+    "load": 0,
+    "generation": 0,
+    "flows": 0
   }
 }
